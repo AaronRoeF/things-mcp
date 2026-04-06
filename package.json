@@ -1,0 +1,30 @@
+{
+  "name": "@roebot0/things-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Things 3 task manager on macOS.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node start-mcp-server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "things3", "tasks", "macos", "claude", "claude-code"],
+  "author": "AaronRoeF",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AaronRoeF/things-mcp"
+  },
+  "engines": { "node": ">=18" },
+  "files": ["dist/", "start-mcp-server.js", "README.md", "LICENSE"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "better-sqlite3": "^12.8.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.0"
+  }
+}
